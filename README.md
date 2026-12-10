@@ -1,17 +1,13 @@
-<div align="center">
+# Eureka Space 世界設定資料
 
-# Eureka Space
+## 対象
+
+Eternal Dominion Universe の架空のE16連星系に関する百科事典です。
 
 **EDU ユニバース百科事典 — E16 連星系の知識を探求する**
 
 [English](#english) · [日本語](#日本語)
 
-</div>
-
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=flat-square&logo=tailwindcss)](https://tailwindcss.com)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)]()
 
 🌐 **Live**: [eurekaspace.netlify.app](https://eurekaspace.netlify.app)
 
@@ -37,13 +33,11 @@ Eureka Space は EDU（Eternal Dominion Universe）の百科事典サイト。E1
 ### Quick Start
 
 ```bash
-git clone https://github.com/gentaron/eurekaspace.git && cd eurekaspace
 npm install
 npm run dev          # http://localhost:3000
 npm run build        # production build
 npm run start        # production server
 ```
-
 ### Tech Stack
 
 | Layer | Technology |
@@ -74,7 +68,6 @@ eurekaspace/
 ├── public/               # Character PNGs, music MP3s, video MP4s
 └── Caddyfile             # Caddy reverse proxy config
 ```
-
 ---
 
 ## English
@@ -96,26 +89,26 @@ Eureka Space is the encyclopedia site for the **Eternal Dominion Universe (EDU)*
 
 | Repo | Description |
 |------|-------------|
-| [gentaron/edu](https://github.com/gentaron/edu) | Main EDU application |
-| [gentaron/edutext](https://github.com/gentaron/edutext) | Story text files (JP/EN) |
-| [gentaron/image](https://github.com/gentaron/image) | Character artwork |
-| [gentaron/laylaland](https://github.com/gentaron/laylaland) | Layla character site |
-| [gentaron/irisworlds](https://github.com/gentaron/irisworlds) | Iris character site |
+| [edu](https://github.com/gentaron/edu) | Main EDU application |
+| [edutext](https://github.com/gentaron/edutext) | Story text files (JP/EN) |
+| [image](https://github.com/gentaron/image) | Character artwork |
+| [laylaland](https://github.com/gentaron/laylaland) | Layla character site |
+| [irisworlds](https://github.com/gentaron/irisworlds) | Iris character site |
 
 ## License
 
 [MIT](LICENSE)
 
-<!-- ecosystem:begin (自動生成: gentaron/infocollect の ecosystem/registry.json から。手で直さない) -->
+<!-- ecosystem:begin -->
 
 ## つながり
 
 gentaron のリポジトリ群のうち **EDU 宇宙** の一つ。EDU ユニバース百科事典。
 
 - **受け取る**: [edutext](https://github.com/gentaron/edutext)（EDU の原典）、[image](https://github.com/gentaron/image)（キャラクターアート）
-- **同じ島**: [edu](https://github.com/gentaron/edu)、[irisworlds](https://github.com/gentaron/irisworlds)、[laylaland](https://github.com/gentaron/laylaland)、[edunft](https://github.com/gentaron/edunft)、[gamemina](https://github.com/gentaron/gamemina)
-- **前身**: [yelanwiki](https://github.com/gentaron/yelanwiki)
+- **同じ島**: [edu](https://github.com/gentaron/edu)、[irisworlds](https://github.com/gentaron/irisworlds)、[laylaland](https://github.com/gentaron/laylaland)、[edunft](https://github.com/gentaron/edunft)、[gamemina](https://github.com/gentaron/symphony-of-stars-game)
+- **前身**: [yelanwiki](https://github.com/gentaron/yelan-character-reference)
 
-全体の地図 → [ecosystem](https://github.com/gentaron/infocollect/blob/HEAD/ecosystem/README.md)
+全体の地図 → [ecosystem](https://github.com/gentaron/technical-source-index/blob/HEAD/ecosystem/README.md)
 
 <!-- ecosystem:end -->
